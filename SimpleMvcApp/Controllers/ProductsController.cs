@@ -25,7 +25,7 @@ public class ProductsController : Controller
         {
             Id = 3,
             Name = "Booking Portal",
-            Description = "A lightweight web portal for managing customer bookings.",
+            Description = "A lightweight web portal for managing customer bookings and invoices.",
             Price = 499
         }
     ];
