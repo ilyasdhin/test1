@@ -1,0 +1,20 @@
+@model SimpleMvcApp.Models.Product
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<section class="page-header">
+    <p class="text-uppercase text-primary fw-semibold mb-2">Product details</p>
+    <h1>@Model.Name</h1>
+    <p class="lead">@Model.Description</p>
+</section>
+
+<dl class="details-list">
+    <dt>Product ID</dt>
+    <dd>@Model.Id</dd>
+    <dt>Price</dt>
+    <dd>@Model.Price.ToString("C")</dd>
+</dl>
+
+<a class="btn btn-outline-secondary" asp-controller="Products" asp-action="Index">Back to products</a>
