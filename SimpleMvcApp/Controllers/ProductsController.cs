@@ -11,21 +11,21 @@ public class ProductsController : Controller
         {
             Id = 1,
             Name = "Starter Website",
-            Description = "A clean MVC starter for small teams and experiments.",
+            Description = "A polished MVC foundation for teams launching a focused web presence.",
             Price = 199
         },
         new()
         {
             Id = 2,
             Name = "Business Dashboard",
-            Description = "Simple reporting pages built with controllers and Razor views.",
+            Description = "Clear reporting screens that turn everyday business activity into useful insights.",
             Price = 349
         },
         new()
         {
             Id = 3,
             Name = "Booking Portal",
-            Description = "A lightweight web portal for managing customer bookings and invoices.",
+            Description = "A streamlined portal for handling customer bookings, follow-ups, and invoices.",
             Price = 499
         }
     ];
