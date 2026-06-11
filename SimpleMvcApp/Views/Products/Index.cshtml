@@ -7,7 +7,7 @@
 <section class="page-header">
     <p class="text-uppercase text-primary fw-semibold mb-2">Catalog</p>
     <h1>Products</h1>
-    <p class="lead">Browse a few sample products rendered through an MVC controller and Razor view.</p>
+    <p class="lead">Explore practical web packages shaped for small teams, growing businesses, and everyday operations.</p>
 </section>
 
 <div class="row g-4">
@@ -19,7 +19,7 @@
                 <p>@product.Description</p>
                 <div class="d-flex align-items-center justify-content-between mt-4">
                     <span class="product-price">@product.Price.ToString("C")</span>
-                    <a class="btn btn-primary" asp-controller="Products" asp-action="Details" asp-route-id="@product.Id">View</a>
+                    <a class="btn btn-primary" asp-controller="Products" asp-action="Details" asp-route-id="@product.Id">View details</a>
                 </div>
             </article>
         </div>
