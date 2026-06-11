@@ -1,0 +1,27 @@
+@model IEnumerable<SimpleMvcApp.Models.Product>
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<section class="page-header">
+    <p class="text-uppercase text-primary fw-semibold mb-2">Catalog</p>
+    <h1>Products</h1>
+    <p class="lead">Browse a few sample products rendered through an MVC controller and Razor view.</p>
+</section>
+
+<div class="row g-4">
+    @foreach (var product in Model)
+    {
+        <div class="col-md-4">
+            <article class="product-card h-100">
+                <h2>@product.Name</h2>
+                <p>@product.Description</p>
+                <div class="d-flex align-items-center justify-content-between mt-4">
+                    <span class="product-price">@product.Price.ToString("C")</span>
+                    <a class="btn btn-primary" asp-controller="Products" asp-action="Details" asp-route-id="@product.Id">View</a>
+                </div>
+            </article>
+        </div>
+    }
+</div>
